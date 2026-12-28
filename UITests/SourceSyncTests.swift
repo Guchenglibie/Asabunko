@@ -28,8 +28,7 @@ final class SourceSyncTests: XCTestCase {
         XCTAssertFalse(app.button(containing: "Japanese Test").exists, "A Japanese source does not install.")
         XCTAssertEqual(try downloads() - start, 1)
 
-        // The rest of the test edits the text of the list, and the edit menu of iOS has the language of the device.
-        // So the app starts again in English, with the same library.
+        // The app starts again in the language of the device, with the same library.
         app.terminate()
         app.launchArguments = []
         app.launch()
@@ -64,14 +63,14 @@ final class SourceSyncTests: XCTestCase {
         app.buttons["Edit the source list"].tap()
         let box = app.textViews["Source list"]
         XCTAssertTrue(box.waitForExistence(timeout: 5))
-        // Select All of the edit menu selects the old text, and the new text takes its place.
+        // The keyboard can cover all but one line of the box. So each turn puts the cursor at the end of the line that
+        // shows, and removes the text before it. A small screen has no room for the edit menu.
         box.tap()
-        box.press(forDuration: 1.2)
-        let all = app.menuItems["Select All"]
-        // The keyboard can move the box during the press, and then no menu shows.
-        if !all.waitForExistence(timeout: 5) { box.press(forDuration: 1.2) }
-        XCTAssertTrue(all.waitForExistence(timeout: 5), "The edit menu shows.")
-        all.tap()
+        for _ in 0..<6 {
+            guard let old = box.value as? String, !old.isEmpty else { break }
+            box.coordinate(withNormalizedOffset: CGVector(dx: 0.97, dy: 0.6)).tap()
+            box.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: old.count))
+        }
         box.typeText(text)
         XCTAssertEqual(box.value as? String, text, "The box has only the new list.")
         app.saveSourceList()
