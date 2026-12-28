@@ -47,7 +47,7 @@ struct SettingsScreen: View {
                     Toggle("Check in the background", isOn: Binding(get: { checks }, set: { on in
                         checks = on
                         ChapterChecks.schedule()
-                        if on { Task { if !(await ChapterChecks.askForNotifications()) { message = "Turn on the notifications of Asabunko in the Settings app to know about new chapters." } } }
+                        if on { Task { if !(await ChapterChecks.askForNotifications()) { message = String(localized: "Turn on the notifications of Asabunko in the Settings app to know about new chapters.") } } }
                     }))
                     Toggle("Download only on Wi-Fi", isOn: $wifiOnly)
                 } header: {
@@ -126,15 +126,15 @@ struct SettingsScreen: View {
             ) { _ in exporting = nil }
             .filePicker(isPresented: $restoring, types: [.json]) { urls in
                 guard let url = urls.first else {
-                    message = "iOS did not give the file to Asabunko. Choose it again."
+                    message = String(localized: "iOS did not give the file to Asabunko. Choose it again.")
                     return
                 }
                 do {
                     pending = try Backup.decode(Data(contentsOf: url))
                 } catch Backup.Failure.newer {
-                    message = "A newer version of Asabunko made this backup. Update the app first."
+                    message = String(localized: "A newer version of Asabunko made this backup. Update the app first.")
                 } catch {
-                    message = "This file is not a backup of Asabunko."
+                    message = String(localized: "This file is not a backup of Asabunko.")
                 }
             }
             .confirmationDialog(
@@ -149,12 +149,12 @@ struct SettingsScreen: View {
                         let result = await app.restore(backup)
                         // An alert that comes while the dialog closes does not show, so it waits for the dialog.
                         try? await Task.sleep(for: .milliseconds(600))
-                        var text = "The backup is restored."
+                        var text = String(localized: "The backup is restored.")
                         if !result.skipped.isEmpty {
-                            text += "\n\nImport these books again, because their files are not on this device:\n" + result.skipped.joined(separator: "\n")
+                            text += "\n\n" + String(localized: "Import these books again, because their files are not on this device:") + "\n" + result.skipped.joined(separator: "\n")
                         }
                         if !result.sources.isEmpty {
-                            text += "\n\nThese sources did not download. Open Settings, Sources, and install them again when you have a network:\n" + result.sources.joined(separator: "\n")
+                            text += "\n\n" + String(localized: "These sources did not download. Open Settings, Sources, and install them again when you have a network:") + "\n" + result.sources.joined(separator: "\n")
                         }
                         message = text
                     }

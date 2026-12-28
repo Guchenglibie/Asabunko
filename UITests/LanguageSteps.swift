@@ -16,6 +16,7 @@ struct LanguageWords {
     var addSources: String, sources: String, sourceList: String, save: String, saved: String
     var examples: [String], kind: String, comicSource: String
     var popularNow: String, popularComics: String, searchTitles: String, kinds: [String]
+    var notImported: String, noImages: String
 }
 
 extension XCTestCase {
@@ -143,6 +144,17 @@ extension XCTestCase {
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", words.seriesPlace)).firstMatch.waitForExistence(timeout: 5),
                       "An online comic has its own word for a chapter.")
         keep(app, "\(words.language) library with an online comic")
+    }
+
+    /// A file that Asabunko cannot import gives a message in the language of the app.
+    func checkImportFault(_ words: LanguageWords) throws {
+        let (app, folder) = try launch(words)
+        let file = folder.appendingPathComponent("Empty.cbz")
+        try StoredZip.write([("note.txt", Data("No image is here.".utf8))], to: file)
+        app.open(file)
+        let message = app.alerts.staticTexts.matching(NSPredicate(format: "label CONTAINS %@ AND label CONTAINS %@", words.notImported, words.noImages)).firstMatch
+        XCTAssertTrue(message.waitForExistence(timeout: 15))
+        keep(app, "\(words.language) import fault")
     }
 
     private func keep(_ app: XCUIApplication, _ name: String) {

@@ -40,7 +40,7 @@ extension AppModel {
                         library.books[index].tracking[place].sent = max(library.books[index].tracking[place].sent, chapters)
                     }
                 } catch TrackerError.notSignedIn {
-                    fault = "Sign in to \(link.kind.name) again in Settings to send your progress."
+                    fault = String(localized: "Sign in to \(link.kind.name) again in Settings to send your progress.")
                 } catch {}
             }
         }

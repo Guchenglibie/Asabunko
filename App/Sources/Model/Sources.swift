@@ -20,10 +20,10 @@ enum ChapterFault: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .missing: "The file of the chapter is not on this device."
-        case .sourceGone: "The source of this book is not installed. Add its list again in Settings, Sources."
-        case .notText: "The source gave images for this chapter, not text."
-        case .notPages: "The source gave text for this chapter, not pages."
+        case .missing: String(localized: "The file of the chapter is not on this device.")
+        case .sourceGone: String(localized: "The source of this book is not installed. Add its list again in Settings, Sources.")
+        case .notText: String(localized: "The source gave images for this chapter, not text.")
+        case .notPages: String(localized: "The source gave text for this chapter, not pages.")
         }
     }
 }

@@ -435,6 +435,38 @@
         }
       }
     },
+    "A newer version of Asabunko made this backup. Update the app first.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "このバックアップは新しいバージョンの Asabunko で作られました。先にアプリを更新してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此备份由更新版本的 Asabunko 创建。请先更新应用。"
+          }
+        }
+      }
+    },
+    "A newer version of Asabunko wrote this library. Update the app to open it. Asabunko does not change the file.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "このライブラリは新しいバージョンの Asabunko で書き込まれました。開くにはアプリを更新してください。Asabunko はファイルを変更しません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此书库由更新版本的 Asabunko 写入。请更新应用后再打开。Asabunko 不会更改该文件。"
+          }
+        }
+      }
+    },
     "A quiet night for reading": {
       "localizations": {
         "ja": {
@@ -692,6 +724,22 @@
         }
       }
     },
+    "Asabunko cannot read .%@ files yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko はまだ .%@ ファイルを読めません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko 尚无法读取 .%@ 文件。"
+          }
+        }
+      }
+    },
     "Asabunko cannot read the files of this book.": {
       "localizations": {
         "ja": {
@@ -704,6 +752,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "Asabunko 无法读取这本书的文件。"
+          }
+        }
+      }
+    },
+    "Asabunko could not read %@.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko は %@ を読み込めませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko 无法读取 %@。"
           }
         }
       }
@@ -1904,6 +1968,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "导入书籍"
+          }
+        }
+      }
+    },
+    "Import these books again, because their files are not on this device:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "次の本はファイルが端末にないため、もう一度読み込んでください:"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "以下书籍的文件不在此设备上，请重新导入："
           }
         }
       }
@@ -4148,6 +4228,22 @@
         }
       }
     },
+    "Sign in to %@ again in Settings to send your progress.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "読書の進み具合を送るには、設定で %@ にもう一度サインインしてください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "要发送阅读进度，请在“设置”中重新登录 %@。"
+          }
+        }
+      }
+    },
     "Sign in to %@ in Settings, Trackers.": {
       "localizations": {
         "ja": {
@@ -4208,6 +4304,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "大小"
+          }
+        }
+      }
+    },
+    "Some files were not imported.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "一部のファイルを読み込めませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "部分文件未能导入。"
           }
         }
       }
@@ -4516,6 +4628,86 @@
         }
       }
     },
+    "The Kindle book has DRM. Asabunko reads only books with no DRM.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この Kindle 本には DRM があります。Asabunko は DRM のない本だけを読めます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本 Kindle 书有 DRM 保护。Asabunko 只能读取没有 DRM 的书。"
+          }
+        }
+      }
+    },
+    "The Kindle book has no text.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この Kindle 本にはテキストがありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本 Kindle 书没有文本。"
+          }
+        }
+      }
+    },
+    "The Kindle book uses the compression of the Kindle store, which Asabunko cannot read.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この Kindle 本は Kindle ストアの圧縮形式を使っているため、Asabunko では読めません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本 Kindle 书使用 Kindle 商店的压缩格式，Asabunko 无法读取。"
+          }
+        }
+      }
+    },
+    "The PDF has no pages.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "PDF にページがありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "PDF 没有页面。"
+          }
+        }
+      }
+    },
+    "The PDF needs a password. Remove the password, then import it again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この PDF にはパスワードが必要です。パスワードを解除してから、もう一度読み込んでください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此 PDF 需要密码。请移除密码后重新导入。"
+          }
+        }
+      }
+    },
     "The URL does not give an OPDS catalog or a source list that Asabunko knows.": {
       "localizations": {
         "ja": {
@@ -4548,6 +4740,22 @@
         }
       }
     },
+    "The archive is damaged or locked with a password.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "アーカイブが壊れているか、パスワードでロックされています。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "压缩包已损坏或受密码保护。"
+          }
+        }
+      }
+    },
     "The backup is one file with your books, your places, your sources, and the chapters of your online books. It does not hold the files of your books or the passwords of your sources. Keep it in Files or in iCloud Drive.": {
       "localizations": {
         "ja": {
@@ -4560,6 +4768,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "备份是一个文件，包含你的书、阅读位置、来源以及在线书籍的章节。它不包含书籍文件，也不包含来源密码。请将其保存在“文件”或 iCloud Drive 中。"
+          }
+        }
+      }
+    },
+    "The backup is restored.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "バックアップを復元しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "备份已恢复。"
           }
         }
       }
@@ -4592,6 +4816,54 @@
           "stringUnit": {
             "state": "translated",
             "value": "这本书及其进度将从书库中移除。导入的文件仍保留在原处。"
+          }
+        }
+      }
+    },
+    "The book has DRM. Asabunko reads only books with no DRM.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この本には DRM があります。Asabunko は DRM のない本だけを読めます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本书有 DRM 保护。Asabunko 只能读取没有 DRM 的书。"
+          }
+        }
+      }
+    },
+    "The book has no chapters.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この本には章がありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本书没有章节。"
+          }
+        }
+      }
+    },
+    "The book is damaged. It has no package file.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この本は壊れています。パッケージファイルがありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本书已损坏，缺少包文件。"
           }
         }
       }
@@ -4724,6 +4996,70 @@
         }
       }
     },
+    "The file has no images.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ファイルに画像がありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "文件中没有图片。"
+          }
+        }
+      }
+    },
+    "The file is not a MOBI or AZW3 book.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ファイルは MOBI または AZW3 の本ではありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "该文件不是 MOBI 或 AZW3 书籍。"
+          }
+        }
+      }
+    },
+    "The file is not a PDF.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ファイルは PDF ではありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "该文件不是 PDF。"
+          }
+        }
+      }
+    },
+    "The file of the chapter is not on this device.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この話のファイルは端末にありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "本章节的文件不在此设备上。"
+          }
+        }
+      }
+    },
     "The library did not load": {
       "localizations": {
         "ja": {
@@ -4788,6 +5124,38 @@
         }
       }
     },
+    "The server answered with the code %lld.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "サーバがコード %lld を返しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "服务器返回了代码 %lld。"
+          }
+        }
+      }
+    },
+    "The server refused the user name or the password.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "サーバがユーザ名またはパスワードを拒否しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "服务器拒绝了用户名或密码。"
+          }
+        }
+      }
+    },
     "The source did not answer": {
       "localizations": {
         "ja": {
@@ -4800,6 +5168,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "来源没有响应"
+          }
+        }
+      }
+    },
+    "The source gave images for this chapter, not text.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ソースはこの話のテキストではなく画像を返しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "来源为本章节返回了图片，而不是文本。"
           }
         }
       }
@@ -4836,6 +5220,38 @@
         }
       }
     },
+    "The source gave text for this chapter, not pages.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ソースはこの話のページではなくテキストを返しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "来源为本章节返回了文本，而不是页面。"
+          }
+        }
+      }
+    },
+    "The source of this book is not installed. Add its list again in Settings, Sources.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この本のソースはインストールされていません。設定の「ソース」でリストをもう一度追加してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "这本书的来源未安装。请在“设置 > 来源”中重新添加它的列表。"
+          }
+        }
+      }
+    },
     "The source of this series is not installed.": {
       "localizations": {
         "ja": {
@@ -4868,6 +5284,22 @@
         }
       }
     },
+    "These sources did not download. Open Settings, Sources, and install them again when you have a network:": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "次のソースをダウンロードできませんでした。ネットワークに接続してから、設定の「ソース」でもう一度インストールしてください:"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "以下来源未能下载。有网络时，请在“设置 > 来源”中重新安装："
+          }
+        }
+      }
+    },
     "This chapter has no pages.": {
       "localizations": {
         "ja": {
@@ -4880,6 +5312,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "本话没有页面。"
+          }
+        }
+      }
+    },
+    "This file is not a backup of Asabunko.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "このファイルは Asabunko のバックアップではありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此文件不是 Asabunko 的备份。"
           }
         }
       }
@@ -5040,6 +5488,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "重试失败的下载（%lld）"
+          }
+        }
+      }
+    },
+    "Turn on the notifications of Asabunko in the Settings app to know about new chapters.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "新しい話のお知らせを受け取るには、「設定」アプリで Asabunko の通知をオンにしてください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "要了解新章节，请在“设置”应用中开启 Asabunko 的通知。"
           }
         }
       }
@@ -5392,6 +5856,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "书架是空的"
+          }
+        }
+      }
+    },
+    "iOS did not give the file to Asabunko. Choose it again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "iOS が Asabunko にファイルを渡しませんでした。もう一度選択してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "iOS 没有将文件交给 Asabunko。请重新选择。"
           }
         }
       }

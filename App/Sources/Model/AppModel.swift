@@ -43,7 +43,7 @@ final class AppModel {
             library = try LibraryStore.load(from: libraryFile)
         } catch LibraryError.newerForm {
             libraryLocked = true
-            fault = "A newer version of Asabunko wrote this library. Update the app to open it. Asabunko does not change the file."
+            fault = String(localized: "A newer version of Asabunko wrote this library. Update the app to open it. Asabunko does not change the file.")
         } catch {
             libraryLocked = true
             let copy = try? LibraryStore.keepBroken(libraryFile)
@@ -177,24 +177,24 @@ final class AppModel {
             importing = (index + 1, urls.count)
         }
         importing = nil
-        if !failed.isEmpty { fault = "Some files were not imported.\n\n" + failed.joined(separator: "\n") }
+        if !failed.isEmpty { fault = String(localized: "Some files were not imported.") + "\n\n" + failed.joined(separator: "\n") }
     }
 
     private static func describe(_ error: Error) -> String {
         switch error {
-        case ImportError.noPages: "The file has no images."
-        case let ImportError.unsupported(ext): "Asabunko cannot read .\(ext) files yet."
-        case ArchiveError.cannotOpen, ArchiveError.cannotRead: "The archive is damaged or locked with a password."
-        case EPUBImporter.Failure.encrypted: "The book has DRM. Asabunko reads only books with no DRM."
-        case EPUBImporter.Failure.noPackage: "The book is damaged. It has no package file."
-        case EPUBImporter.Failure.noChapters: "The book has no chapters."
-        case MOBIImporter.Failure.encrypted: "The Kindle book has DRM. Asabunko reads only books with no DRM."
-        case MOBIImporter.Failure.unsupportedCompression: "The Kindle book uses the compression of the Kindle store, which Asabunko cannot read."
-        case MOBIImporter.Failure.notMOBI: "The file is not a MOBI or AZW3 book."
-        case MOBIImporter.Failure.noText: "The Kindle book has no text."
-        case PDFImporter.Failure.locked: "The PDF needs a password. Remove the password, then import it again."
-        case PDFImporter.Failure.notPDF: "The file is not a PDF."
-        case PDFImporter.Failure.noPages: "The PDF has no pages."
+        case ImportError.noPages: String(localized: "The file has no images.")
+        case let ImportError.unsupported(ext): String(localized: "Asabunko cannot read .\(ext) files yet.")
+        case ArchiveError.cannotOpen, ArchiveError.cannotRead: String(localized: "The archive is damaged or locked with a password.")
+        case EPUBImporter.Failure.encrypted: String(localized: "The book has DRM. Asabunko reads only books with no DRM.")
+        case EPUBImporter.Failure.noPackage: String(localized: "The book is damaged. It has no package file.")
+        case EPUBImporter.Failure.noChapters: String(localized: "The book has no chapters.")
+        case MOBIImporter.Failure.encrypted: String(localized: "The Kindle book has DRM. Asabunko reads only books with no DRM.")
+        case MOBIImporter.Failure.unsupportedCompression: String(localized: "The Kindle book uses the compression of the Kindle store, which Asabunko cannot read.")
+        case MOBIImporter.Failure.notMOBI: String(localized: "The file is not a MOBI or AZW3 book.")
+        case MOBIImporter.Failure.noText: String(localized: "The Kindle book has no text.")
+        case PDFImporter.Failure.locked: String(localized: "The PDF needs a password. Remove the password, then import it again.")
+        case PDFImporter.Failure.notPDF: String(localized: "The file is not a PDF.")
+        case PDFImporter.Failure.noPages: String(localized: "The PDF has no pages.")
         default: error.localizedDescription
         }
     }
@@ -253,7 +253,7 @@ final class AppModel {
         }
         // A book of a line that the user removed and added again finds its source.
         changeLibrary { $0.relinkOrphans() }
-        if !failed.isEmpty { fault = "Asabunko could not read " + failed.joined(separator: ", ") + "." }
+        if !failed.isEmpty { fault = String(localized: "Asabunko could not read \(failed.joined(separator: ", ")).") }
     }
 
     /// Installs some sources at the same time, and counts them.

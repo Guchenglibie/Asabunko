@@ -18,8 +18,8 @@ enum Network {
 
         var errorDescription: String? {
             switch self {
-            case let .status(code) where code == 401 || code == 403: "The server refused the user name or the password."
-            case let .status(code): "The server answered with the code \(code)."
+            case let .status(code) where code == 401 || code == 403: String(localized: "The server refused the user name or the password.")
+            case let .status(code): String(localized: "The server answered with the code \(code).")
             }
         }
     }

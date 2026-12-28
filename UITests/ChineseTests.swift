@@ -39,10 +39,12 @@ final class ChineseTests: XCTestCase {
             "Aidoku 来源", "Paperback 0.9 扩展", "Suwayomi 服务器（用于 Mihon 扩展）",
         ],
         kind: "Aidoku 来源", comicSource: "· 漫画",
-        popularNow: "当前热门", popularComics: "热门漫画", searchTitles: "搜索作品", kinds: ["全部", "漫画", "小说"]
+        popularNow: "当前热门", popularComics: "热门漫画", searchTitles: "搜索作品", kinds: ["全部", "漫画", "小说"],
+        notImported: "部分文件未能导入。", noImages: "文件中没有图片。"
     )
 
     func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
     func testShowsTheLibraryAndTheReaders() throws { try checkLibraryAndReaders(words) }
     func testShowsTheSourcesAndAnOnlineComic() throws { try checkSources(words) }
+    func testShowsTheFaultOfAnImport() throws { try checkImportFault(words) }
 }

@@ -39,10 +39,12 @@ final class JapaneseTests: XCTestCase {
             "Aidoku ソース", "Paperback 0.9 拡張機能", "Suwayomi サーバ (Mihon の拡張機能用)",
         ],
         kind: "Aidoku ソース", comicSource: "· 漫画",
-        popularNow: "今人気の作品", popularComics: "人気の漫画", searchTitles: "作品を検索", kinds: ["すべて", "漫画", "小説"]
+        popularNow: "今人気の作品", popularComics: "人気の漫画", searchTitles: "作品を検索", kinds: ["すべて", "漫画", "小説"],
+        notImported: "一部のファイルを読み込めませんでした。", noImages: "ファイルに画像がありません。"
     )
 
     func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
     func testShowsTheLibraryAndTheReaders() throws { try checkLibraryAndReaders(words) }
     func testShowsTheSourcesAndAnOnlineComic() throws { try checkSources(words) }
+    func testShowsTheFaultOfAnImport() throws { try checkImportFault(words) }
 }
