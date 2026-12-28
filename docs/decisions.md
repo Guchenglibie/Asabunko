@@ -768,3 +768,16 @@ The choices:
   Storage page measures away from the main thread. A chapter opens with the
   list of chapters in memory. The widget compares its shelf in memory and
   makes its covers with ImageIO. Code that nothing called is gone.
+
+## 2026-12-28: The file picker
+
+- The Library and the restore of a backup use the document picker of UIKit
+  with copies, and not fileImporter of SwiftUI. fileImporter opens a file in
+  its place. For that, iOS makes a permission for the bundle identifier of the
+  app. When the signature has a different application identifier, the
+  permission fails. Then "Open" does nothing, and iOS does not call the app.
+  A build with such a signature shows this in the Simulator with iOS 27.1.
+- The app cannot show an error for that fault, because iOS does not tell the
+  app about it. A copy needs no permission, so the fault does not occur.
+- The picker makes a copy of each file or folder that a person picks. The app
+  removes the copies after the import.
