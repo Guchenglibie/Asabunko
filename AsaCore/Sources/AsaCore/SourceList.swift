@@ -13,16 +13,6 @@ public enum SourceKind: String, Codable, Sendable, CaseIterable {
     /// A Suwayomi server, which runs the extensions of Mihon.
     case suwayomi
 
-    public var name: String {
-        switch self {
-        case .opds: "OPDS catalog"
-        case .lnreader: "LNReader plugins"
-        case .aidoku: "Aidoku sources"
-        case .paperback: "Paperback extensions"
-        case .suwayomi: "Suwayomi server"
-        }
-    }
-
     /// The kind that the URL tells, or nil when only its content can tell.
     public static func guess(_ url: URL) -> SourceKind? {
         let text = url.absoluteString.lowercased()

@@ -37,7 +37,7 @@ private struct TrackerSection: View {
                 .autocorrectionDisabled()
                 .accessibilityLabel("\(kind.name) client ID")
             if signedIn {
-                LabeledContent(kind.name, value: "Signed in")
+                LabeledContent(kind.name, value: String(localized: "Signed in"))
                 Button("Sign out of \(kind.name)", role: .destructive) {
                     TrackerAccounts.setToken(nil, for: kind)
                     signedIn = false
@@ -155,7 +155,7 @@ struct TrackSheet: View {
         defer { searching = false }
         do {
             hits = try await TrackerAccounts.tracker(kind).search(query)
-            if hits.isEmpty { failure = "\(kind.name) has no title with these words." }
+            if hits.isEmpty { failure = String(localized: "\(kind.name) has no title with these words.") }
         } catch {
             failure = error.localizedDescription
         }

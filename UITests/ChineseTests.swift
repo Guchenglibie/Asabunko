@@ -32,9 +32,17 @@ final class ChineseTests: XCTestCase {
         filter: "筛选阅读列表", filters: ["未读", "在设备上", "漫画", "小说"],
         pageLayout: "页面布局", fits: ["适合屏幕", "适合宽度", "适合高度"], taps: ["左右翻页", "两侧均向后翻", "不翻页"],
         textSettings: "文本设置", fonts: ["衬线体", "无衬线体"],
-        pagePlace: "第 1 页 / 共 3 页", novelPlace: "第 1 章 / 共 3 章", seriesPlace: "第 1 话 /", pageCount: "1 / 3"
+        pagePlace: "第 1 页 / 共 3 页", novelPlace: "第 1 章 / 共 3 章", seriesPlace: "第 1 话 /", pageCount: "1 / 3",
+        addSources: "添加来源", sources: "来源", sourceList: "来源列表", save: "保存", saved: "已保存 1 个来源。",
+        examples: [
+            "OPDS 目录：Komga、Kavita、Calibre-web", "LNReader 插件（用于网络小说）",
+            "Aidoku 来源", "Paperback 0.9 扩展", "Suwayomi 服务器（用于 Mihon 扩展）",
+        ],
+        kind: "Aidoku 来源", comicSource: "· 漫画",
+        popularNow: "当前热门", popularComics: "热门漫画", searchTitles: "搜索作品", kinds: ["全部", "漫画", "小说"]
     )
 
     func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
     func testShowsTheLibraryAndTheReaders() throws { try checkLibraryAndReaders(words) }
+    func testShowsTheSourcesAndAnOnlineComic() throws { try checkSources(words) }
 }

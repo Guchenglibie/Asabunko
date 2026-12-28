@@ -13,7 +13,7 @@ struct BrowserCheckBanner: View {
                 HStack(spacing: 12) {
                     Image(systemName: "checkmark.shield").font(.system(size: 20)).foregroundStyle(Palette.accent)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("\(url.host ?? "A site") asks for a check").font(Karla.font(15, .bold)).lineLimit(1)
+                        Text("\(url.host ?? String(localized: "A site")) asks for a check").font(Karla.font(15, .bold)).lineLimit(1)
                         Text("Open the page and pass the check once.").font(Karla.font(13)).foregroundStyle(Palette.textSecondary)
                     }
                     Spacer(minLength: 4)
@@ -57,7 +57,7 @@ struct BrowserCheckSheet: View {
         NavigationStack {
             CheckWebView(url: url, title: $title) { onClose(true) }
                 .ignoresSafeArea(edges: .bottom)
-                .navigationTitle(title.isEmpty ? (url.host ?? "Check") : title)
+                .navigationTitle(title.isEmpty ? (url.host ?? String(localized: "Check")) : title)
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
                     ToolbarItem(placement: .cancellationAction) {

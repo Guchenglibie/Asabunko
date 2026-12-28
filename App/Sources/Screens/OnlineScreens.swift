@@ -27,14 +27,14 @@ struct SourceListScreen: View {
                 ProgressView().frame(maxWidth: .infinity)
             }
             ForEach(languages, id: \.self) { language in
-                Section(language.isEmpty ? "Other" : language) {
+                Section(language.isEmpty ? String(localized: "Other") : language) {
                     ForEach(shown.filter { $0.language == language }) { info in row(info) }
                 }
             }
         }
         .asaForm()
         .asaScreen()
-        .navigationTitle(link.name ?? link.kind?.name ?? "Sources")
+        .navigationTitle(link.name ?? link.kind?.name ?? String(localized: "Sources"))
         .navigationBarTitleDisplayMode(.inline)
         .searchable(text: $filter, prompt: "Name or language")
         .task { await load() }
@@ -47,7 +47,7 @@ struct SourceListScreen: View {
             SourceIcon(url: info.icon)
             VStack(alignment: .leading, spacing: 2) {
                 Text(info.name).font(Karla.font(16, .bold))
-                Text([info.version.isEmpty ? nil : "Version \(info.version)", info.adult ? "18+" : nil].compactMap { $0 }.joined(separator: " · "))
+                Text([info.version.isEmpty ? nil : String(localized: "Version \(info.version)"), info.adult ? "18+" : nil].compactMap { $0 }.joined(separator: " · "))
                     .font(Karla.font(12)).foregroundStyle(Palette.textSecondary)
             }
             Spacer()
@@ -127,14 +127,23 @@ struct OnlineSourceScreen: View {
     @State private var settingsChanged = false
     @State private var generation = 0
 
-    enum Listing: String, CaseIterable { case popular = "Popular", latest = "Latest" }
+    enum Listing: CaseIterable {
+        case popular, latest
+
+        var name: LocalizedStringKey {
+            switch self {
+            case .popular: "Popular"
+            case .latest: "Latest"
+            }
+        }
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 if searching.isEmpty, applied.isEmpty, source?.canShowLatest == true {
                     Picker("List", selection: $list) {
-                        ForEach(Listing.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                        ForEach(Listing.allCases, id: \.self) { Text($0.name).tag($0) }
                     }
                     .pickerStyle(.segmented)
                 }
@@ -564,7 +573,7 @@ struct OnlineSeriesScreen: View {
             }
         } label: {
             HStack(spacing: 4) {
-                Text(installed?.info.name ?? "Source").font(Karla.font(13, .bold))
+                Text(installed?.info.name ?? String(localized: "Source")).font(Karla.font(13, .bold))
                 if hits.count > 1 {
                     Text("· \(hits.count) sources").font(Karla.font(13))
                     Image(systemName: "chevron.up.chevron.down").font(.system(size: 10, weight: .bold))
@@ -580,13 +589,13 @@ struct OnlineSeriesScreen: View {
 
     /// "Name · 12 chapters", or why the source has no number.
     private func line(_ hit: SearchHit) -> String {
-        let name = app.library.installed.first { $0.id == hit.source }?.info.name ?? "Source"
+        let name = app.library.installed.first { $0.id == hit.source }?.info.name ?? String(localized: "Source")
         if let details = answers[hit.source] {
             let count = SourceChoice.distinctChapters(details.chapters)
-            return "\(name) · \(count == 1 ? "1 chapter" : "\(count) chapters")"
+            return count == 1 ? String(localized: "\(name) · 1 chapter") : String(localized: "\(name) · \(count) chapters")
         }
-        if faults[hit.source] != nil { return "\(name) · no answer" }
-        return "\(name) · loading"
+        if faults[hit.source] != nil { return String(localized: "\(name) · no answer") }
+        return String(localized: "\(name) · loading")
     }
 
     /// The state of the download of a chapter: on the device, downloading, or waiting.

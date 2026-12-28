@@ -50,9 +50,11 @@ struct OptionRow: View {
     /// One number of a range. An empty field has no bound.
     private func bound(from: Bool, min: Double?, max: Double?, decimal: Bool) -> some View {
         let range: (Double?, Double?) = if case let .range(low, high) = value { (low, high) } else { (nil, nil) }
-        let hint = (from ? min : max).map { decimal ? String($0) : String(Int($0)) } ?? (from ? "From" : "To")
+        // "To" is also the name of the new source in Move books, which is another word in other languages.
+        let name = from ? String(localized: "range.from", defaultValue: "From") : String(localized: "range.to", defaultValue: "To")
+        let hint = (from ? min : max).map { decimal ? String($0) : String(Int($0)) } ?? name
         // LabeledContent puts the title of the filter before the name of each field.
-        return RangeBound(label: from ? "from" : "to", hint: hint, decimal: decimal, number: Binding(
+        return RangeBound(label: name.lowercased(), hint: hint, decimal: decimal, number: Binding(
             get: { from ? range.0 : range.1 },
             set: { value = from ? .range(from: $0, to: range.1) : .range(from: range.0, to: $0) }))
     }
@@ -61,8 +63,8 @@ struct OptionRow: View {
 
     private func summary(_ choices: [SourceOption.Choice]) -> String {
         guard case let .multi(included, excluded) = value else { return "" }
-        let names = choices.filter { included.contains($0.value) }.map(\.label) + choices.filter { excluded.contains($0.value) }.map { "not " + $0.label }
-        return names.isEmpty ? "Any" : names.joined(separator: ", ")
+        let names = choices.filter { included.contains($0.value) }.map(\.label) + choices.filter { excluded.contains($0.value) }.map { String(localized: "not \($0.label)") }
+        return names.isEmpty ? String(localized: "Any") : names.joined(separator: ", ")
     }
 }
 

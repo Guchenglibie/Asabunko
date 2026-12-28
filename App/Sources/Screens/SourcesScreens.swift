@@ -31,7 +31,7 @@ struct SourcesHomeScreen: View {
                                 SourceIcon(url: installed.info.icon)
                                 VStack(alignment: .leading, spacing: 2) {
                                     Text(installed.info.name).font(Karla.font(16, .bold))
-                                    Text(installed.info.language + (installed.info.novels ? " · Novels" : " · Comics"))
+                                    Text(installed.info.language + " · " + (installed.info.novels ? String(localized: "Novels") : String(localized: "Comics")))
                                         .font(Karla.font(12)).foregroundStyle(Palette.textSecondary)
                                 }
                             }
@@ -69,14 +69,14 @@ struct SourcesHomeScreen: View {
         let kinds: [SourceKind?] = SourceKind.allCases + [nil]
         return kinds.compactMap { kind in
             let links = app.library.sources.filter { $0.kind == kind }
-            return links.isEmpty ? nil : (kind?.name ?? "Unknown kind", links)
+            return links.isEmpty ? nil : (kind?.name ?? String(localized: "Unknown kind"), links)
         }
     }
 
     @ViewBuilder
     private func destination(_ link: SourceLink) -> some View {
         switch link.kind {
-        case .opds: OPDSFeedScreen(source: link, url: link.url, title: link.name ?? link.url.host ?? "Catalog")
+        case .opds: OPDSFeedScreen(source: link, url: link.url, title: link.name ?? link.url.host ?? String(localized: "Catalog"))
         case .lnreader, .suwayomi, .aidoku, .paperback: SourceListScreen(link: link)
         case nil: DetectScreen(link: link)
         }
@@ -90,8 +90,8 @@ struct SourceRow: View {
     var body: some View {
         Label {
             VStack(alignment: .leading, spacing: 2) {
-                Text(link.name ?? link.url.host ?? "Source").font(Karla.font(16, .bold))
-                Text((link.username.map { "\($0) at " } ?? "") + link.shortAddress)
+                Text(link.name ?? link.url.host ?? String(localized: "Source")).font(Karla.font(16, .bold))
+                Text(link.username.map { String(localized: "\($0) at \(link.shortAddress)") } ?? link.shortAddress)
                     .font(Karla.font(13)).foregroundStyle(Palette.textSecondary).lineLimit(1)
             }
         } icon: {
@@ -101,6 +101,16 @@ struct SourceRow: View {
 }
 
 extension SourceKind {
+    var name: String {
+        switch self {
+        case .opds: String(localized: "OPDS catalog")
+        case .lnreader: String(localized: "LNReader plugins")
+        case .aidoku: String(localized: "Aidoku sources")
+        case .paperback: String(localized: "Paperback extensions")
+        case .suwayomi: String(localized: "Suwayomi server")
+        }
+    }
+
     var symbol: String {
         switch self {
         case .opds: "server.rack"
@@ -133,7 +143,7 @@ private struct DetectScreen: View {
                 if let kind = SourceKind.detect(data) {
                     app.learn(link.id, kind: kind, name: nil)
                 } else {
-                    fault = "The URL does not give an OPDS catalog or a source list that Asabunko knows."
+                    fault = String(localized: "The URL does not give an OPDS catalog or a source list that Asabunko knows.")
                 }
             } catch {
                 fault = error.localizedDescription
@@ -210,7 +220,7 @@ struct SourcesScreen: View {
     }
 
     private var kinds: some View {
-        let rows: [(String, String)] = [
+        let rows: [(name: LocalizedStringKey, example: String)] = [
             ("An OPDS catalog: Komga, Kavita, Calibre-web", "https://.../opds/v1.2/catalog"),
             ("LNReader plugins, for web novels", "https://.../plugins.min.json"),
             ("Aidoku sources", "https://.../index.min.json"),
@@ -218,10 +228,10 @@ struct SourcesScreen: View {
             ("A Suwayomi server, for Mihon extensions", "http://...:4567"),
         ]
         return VStack(alignment: .leading, spacing: 8) {
-            ForEach(rows, id: \.0) { row in
+            ForEach(rows, id: \.example) { row in
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(row.0).font(Karla.font(14, .bold))
-                    Text(row.1).font(.system(size: 12, design: .monospaced)).foregroundStyle(Palette.textSecondary)
+                    Text(row.name).font(Karla.font(14, .bold))
+                    Text(row.example).font(.system(size: 12, design: .monospaced)).foregroundStyle(Palette.textSecondary)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -234,7 +244,7 @@ struct SourcesScreen: View {
         editing = false
         let list = app.saveSources(draft)
         draft = SourceList.format(list)
-        saved = "Saved \(list.count) source" + (list.count == 1 ? "" : "s") + "."
+        saved = list.count == 1 ? String(localized: "Saved 1 source.") : String(localized: "Saved \(list.count) sources.")
     }
 }
 
@@ -262,7 +272,7 @@ struct OPDSFeedScreen: View {
             }
         }
         .asaScreen()
-        .navigationTitle(results == nil ? (feed?.title ?? title) : "Results")
+        .navigationTitle(results == nil ? (feed?.title ?? title) : String(localized: "Results"))
         .navigationBarTitleDisplayMode(.inline)
         .modifier(SearchModifier(enabled: feed?.search != nil, query: $query, onSubmit: search, onClear: { results = nil }))
         .task { await load() }
@@ -343,7 +353,7 @@ struct OPDSFeedScreen: View {
             fault = nil
             if url == source.url { app.learn(source.id, kind: .opds, name: feed?.title) }
         } catch OPDSError.notAFeed {
-            fault = "The address does not give an OPDS feed. Check the URL of the catalog."
+            fault = String(localized: "The address does not give an OPDS feed. Check the URL of the catalog.")
         } catch {
             fault = error.localizedDescription
         }

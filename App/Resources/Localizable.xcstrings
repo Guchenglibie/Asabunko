@@ -18,6 +18,22 @@
         }
       }
     },
+    "%@ at %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@(%2$@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@（%2$@）"
+          }
+        }
+      }
+    },
     "%@ client ID": {
       "localizations": {
         "ja": {
@@ -34,6 +50,38 @@
         }
       }
     },
+    "%@ did not load.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ を読み込めませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ 加载失败。"
+          }
+        }
+      }
+    },
+    "%@ has no title with these words.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ にこの言葉を含む作品はありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ 上没有包含这些文字的作品。"
+          }
+        }
+      }
+    },
     "%@ · %lld chapters": {
       "localizations": {
         "ja": {
@@ -46,6 +94,54 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · %2$lld 话"
+          }
+        }
+      }
+    },
+    "%@ · 1 chapter": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 1 話"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 1 话"
+          }
+        }
+      }
+    },
+    "%@ · loading": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 読み込み中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 正在加载"
+          }
+        }
+      }
+    },
+    "%@ · no answer": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 応答なし"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ · 无响应"
           }
         }
       }
@@ -291,6 +387,22 @@
         }
       }
     },
+    "A Suwayomi server, for Mihon extensions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suwayomi サーバ (Mihon の拡張機能用)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suwayomi 服务器（用于 Mihon 扩展）"
+          }
+        }
+      }
+    },
     "A book uses this mode until you choose a mode for it in the reader. A comic with \"YesAndRightToLeft\" in its ComicInfo.xml opens from the right to the left. With \"Keep the screen on\", the screen does not go dark while a book is open. With \"Private reading\", the books that you read do not go into the history or into Continue reading.": {
       "localizations": {
         "ja": {
@@ -335,6 +447,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "静谧的阅读之夜"
+          }
+        }
+      }
+    },
+    "A site": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "サイト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "某个网站"
           }
         }
       }
@@ -451,6 +579,22 @@
         }
       }
     },
+    "Aidoku sources": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aidoku ソース"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aidoku 来源"
+          }
+        }
+      }
+    },
     "All": {
       "localizations": {
         "ja": {
@@ -463,6 +607,38 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "全部"
+          }
+        }
+      }
+    },
+    "An OPDS catalog: Komga, Kavita, Calibre-web": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OPDS カタログ: Komga、Kavita、Calibre-web"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OPDS 目录：Komga、Kavita、Calibre-web"
+          }
+        }
+      }
+    },
+    "Any": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "すべて"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "不限"
           }
         }
       }
@@ -660,6 +836,22 @@
         }
       }
     },
+    "Catalog": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "カタログ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "目录"
+          }
+        }
+      }
+    },
     "Categories": {
       "localizations": {
         "ja": {
@@ -736,6 +928,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "第 %@ 话"
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "確認"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "验证"
           }
         }
       }
@@ -1860,6 +2068,38 @@
         }
       }
     },
+    "LNReader plugins": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "LNReader プラグイン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "LNReader 插件"
+          }
+        }
+      }
+    },
+    "LNReader plugins, for web novels": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "LNReader プラグイン (Web 小説用)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "LNReader 插件（用于网络小说）"
+          }
+        }
+      }
+    },
     "Last read": {
       "localizations": {
         "ja": {
@@ -1872,6 +2112,22 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "最近阅读"
+          }
+        }
+      }
+    },
+    "Latest": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最新"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最新"
           }
         }
       }
@@ -2660,6 +2916,22 @@
         }
       }
     },
+    "OPDS catalog": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OPDS カタログ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OPDS 目录"
+          }
+        }
+      }
+    },
     "Off": {
       "localizations": {
         "ja": {
@@ -2788,6 +3060,22 @@
         }
       }
     },
+    "Other": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "その他"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "其他"
+          }
+        }
+      }
+    },
     "Page": {
       "localizations": {
         "ja": {
@@ -2868,6 +3156,38 @@
         }
       }
     },
+    "Paperback 0.9 extensions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paperback 0.9 拡張機能"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paperback 0.9 扩展"
+          }
+        }
+      }
+    },
+    "Paperback extensions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paperback 拡張機能"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paperback 扩展"
+          }
+        }
+      }
+    },
     "Password": {
       "localizations": {
         "ja": {
@@ -2912,6 +3232,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "粘贴你的目录和来源列表的 URL。Asabunko 会按此设备的语言安装每个列表中的来源。“搜索”和“发现”会使用所有已安装的来源。"
+          }
+        }
+      }
+    },
+    "Popular": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "人気"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "热门"
           }
         }
       }
@@ -3396,6 +3732,22 @@
         }
       }
     },
+    "Results": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "検索結果"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "搜索结果"
+          }
+        }
+      }
+    },
     "Right to left": {
       "localizations": {
         "ja": {
@@ -3472,6 +3824,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "保存会安装每个新列表中的来源。新列表会替换旧列表。要移除某个列表及其来源，请删除它所在的行。对于需要账号的服务器，请填写 https://user:password@host/... 密码会存入钥匙串，列表中只显示用户名。"
+          }
+        }
+      }
+    },
+    "Saved %lld sources.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%lld 件のソースを保存しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "已保存 %lld 个来源。"
+          }
+        }
+      }
+    },
+    "Saved 1 source.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "1 件のソースを保存しました。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "已保存 1 个来源。"
           }
         }
       }
@@ -3796,6 +4180,22 @@
         }
       }
     },
+    "Signed in": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "サインイン済み"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "已登录"
+          }
+        }
+      }
+    },
     "Size": {
       "localizations": {
         "ja": {
@@ -4020,6 +4420,22 @@
         }
       }
     },
+    "Suwayomi server": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suwayomi サーバ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suwayomi 服务器"
+          }
+        }
+      }
+    },
     "Swipe a source to remove it. Open a list below to add a source in another language.": {
       "localizations": {
         "ja": {
@@ -4096,6 +4512,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "文本设置"
+          }
+        }
+      }
+    },
+    "The URL does not give an OPDS catalog or a source list that Asabunko knows.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この URL には、Asabunko が対応する OPDS カタログもソースリストもありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此 URL 未提供 Asabunko 可识别的 OPDS 目录或来源列表。"
+          }
+        }
+      }
+    },
+    "The address does not give an OPDS feed. Check the URL of the catalog.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "このアドレスには OPDS フィードがありません。カタログの URL を確認してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此地址未提供 OPDS 源。请检查目录的 URL。"
           }
         }
       }
@@ -4628,6 +5076,22 @@
         }
       }
     },
+    "Unknown kind": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "不明な種類"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "未知类型"
+          }
+        }
+      }
+    },
     "Unknown source": {
       "localizations": {
         "ja": {
@@ -4720,6 +5184,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "版本"
+          }
+        }
+      }
+    },
+    "Version %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "バージョン %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "版本 %@"
           }
         }
       }
@@ -4928,6 +5408,66 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "iOS 没有将文件交给 Asabunko。请重新导入。"
+          }
+        }
+      }
+    },
+    "not %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ を除外"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "排除 %@"
+          }
+        }
+      }
+    },
+    "range.from": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "下限"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最小"
+          }
+        }
+      }
+    },
+    "range.to": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "上限"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最大"
           }
         }
       }

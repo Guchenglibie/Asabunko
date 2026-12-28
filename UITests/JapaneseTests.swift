@@ -32,9 +32,17 @@ final class JapaneseTests: XCTestCase {
         filter: "読書リストを絞り込む", filters: ["未読", "端末にある本", "漫画", "小説"],
         pageLayout: "ページのレイアウト", fits: ["画面に合わせる", "幅に合わせる", "高さに合わせる"], taps: ["左右でめくる", "どちらの端でも次へ", "めくらない"],
         textSettings: "テキストの設定", fonts: ["明朝体", "ゴシック体"],
-        pagePlace: "1 / 3 ページ", novelPlace: "第 1 話 / 全 3 話", seriesPlace: "第 1 話 /", pageCount: "1 / 3"
+        pagePlace: "1 / 3 ページ", novelPlace: "第 1 話 / 全 3 話", seriesPlace: "第 1 話 /", pageCount: "1 / 3",
+        addSources: "ソースを追加", sources: "ソース", sourceList: "ソースリスト", save: "保存", saved: "1 件のソースを保存しました。",
+        examples: [
+            "OPDS カタログ: Komga、Kavita、Calibre-web", "LNReader プラグイン (Web 小説用)",
+            "Aidoku ソース", "Paperback 0.9 拡張機能", "Suwayomi サーバ (Mihon の拡張機能用)",
+        ],
+        kind: "Aidoku ソース", comicSource: "· 漫画",
+        popularNow: "今人気の作品", popularComics: "人気の漫画", searchTitles: "作品を検索", kinds: ["すべて", "漫画", "小説"]
     )
 
     func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
     func testShowsTheLibraryAndTheReaders() throws { try checkLibraryAndReaders(words) }
+    func testShowsTheSourcesAndAnOnlineComic() throws { try checkSources(words) }
 }
