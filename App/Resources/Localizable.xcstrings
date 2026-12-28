@@ -612,6 +612,22 @@
         }
       }
     },
+    "Bookmark: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "しおり: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "书签：%@"
+          }
+        }
+      }
+    },
     "Books": {
       "localizations": {
         "ja": {
@@ -656,6 +672,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "分类"
+          }
+        }
+      }
+    },
+    "Chapter %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %@ 話"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %@ 章"
           }
         }
       }
@@ -1584,6 +1616,22 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "高亮"
+          }
+        }
+      }
+    },
+    "Highlight: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ハイライト: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "高亮：%@"
           }
         }
       }
@@ -4276,6 +4324,22 @@
         }
       }
     },
+    "The source of this series is not installed.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "この作品のソースはインストールされていません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此作品的来源未安装。"
+          }
+        }
+      }
+    },
     "The tracker gets the number of chapters that you read, each time it goes up.": {
       "localizations": {
         "ja": {
@@ -4800,6 +4864,50 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "iOS 没有将文件交给 Asabunko。请重新导入。"
+          }
+        }
+      }
+    },
+    "series.chapter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %@ 話"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %@ 话"
+          }
+        }
+      }
+    },
+    "series.place": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapter %lld of %lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %1$lld 話 / 全 %2$lld 話"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "第 %1$lld 话 / 共 %2$lld 话"
           }
         }
       }

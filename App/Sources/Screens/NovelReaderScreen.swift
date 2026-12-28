@@ -181,7 +181,7 @@ struct NovelReaderScreen: View {
 
     private func title(of index: Int) -> String {
         guard let novel, novel.chapters.indices.contains(index) else { return "" }
-        return novel.chapters[index].title ?? "Chapter \(index + 1)"
+        return novel.chapters[index].title ?? book?.chapterName(index) ?? ""
     }
 
     private var chrome: some View {
@@ -372,7 +372,7 @@ struct NovelReaderScreen: View {
                                 }
                             }
                         }
-                        .accessibilityLabel((mark.kind == .highlight ? "Highlight: " : "Bookmark: ") + mark.text)
+                        .accessibilityLabel(mark.kind == .highlight ? "Highlight: \(mark.text)" : "Bookmark: \(mark.text)")
                     }
                     .onDelete { offsets in
                         let ids = Set(offsets.map { app.library.marks(of: bookID)[$0].id })

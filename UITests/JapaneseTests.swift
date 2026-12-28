@@ -27,8 +27,14 @@ final class JapaneseTests: XCTestCase {
         language: "ja", locale: "ja_JP",
         library: "ライブラリ", discover: "発見", search: "検索", settings: "設定",
         appearance: "外観", looks: ["端末に合わせる", "暖かいダーク", "紙"],
-        readingMode: "読書モード", modes: ["左から右", "右から左", "縦スクロール"]
+        readingMode: "読書モード", modes: ["左から右", "右から左", "縦スクロール"],
+        close: "閉じる", done: "完了", continueReading: "続きを読む", readList: "読書リスト", all: "すべて", dateAdded: "追加日",
+        filter: "読書リストを絞り込む", filters: ["未読", "端末にある本", "漫画", "小説"],
+        pageLayout: "ページのレイアウト", fits: ["画面に合わせる", "幅に合わせる", "高さに合わせる"], taps: ["左右でめくる", "どちらの端でも次へ", "めくらない"],
+        textSettings: "テキストの設定", fonts: ["明朝体", "ゴシック体"],
+        pagePlace: "1 / 3 ページ", novelPlace: "第 1 話 / 全 3 話", seriesPlace: "第 1 話 /", pageCount: "1 / 3"
     )
 
     func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
+    func testShowsTheLibraryAndTheReaders() throws { try checkLibraryAndReaders(words) }
 }
