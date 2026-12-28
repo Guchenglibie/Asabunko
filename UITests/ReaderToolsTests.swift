@@ -75,6 +75,9 @@ final class ReaderToolsTests: XCTestCase {
         tile.tap()
         XCTAssertTrue(app.staticTexts["Chapter 1 of 3"].waitForExistence(timeout: 10))
 
+        // The speech needs the text of the chapter, which can come after the bars.
+        XCTAssertTrue(app.webViews.staticTexts.matching(NSPredicate(format: "label CONTAINS 'The kettle sang'")).firstMatch.waitForExistence(timeout: 30))
+
         // The speech goes from one sentence to the next.
         app.buttons["Read aloud"].tap()
         let stop = app.buttons["Stop reading aloud"]
