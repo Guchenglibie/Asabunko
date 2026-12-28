@@ -165,15 +165,6 @@ public struct Book: Codable, Sendable, Identifiable, Equatable {
 /// The orders of the read list.
 public enum ReadListOrder: String, CaseIterable, Sendable {
     case added, lastRead, title, unread
-
-    public var name: String {
-        switch self {
-        case .added: "Date added"
-        case .lastRead: "Last read"
-        case .title: "Title"
-        case .unread: "Unread first"
-        }
-    }
 }
 
 /// A category of the read list, such as "Reading" or "On hold".

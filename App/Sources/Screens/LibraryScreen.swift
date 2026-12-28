@@ -51,7 +51,7 @@ struct LibraryScreen: View {
                 guard app.library.books.contains(where: { $0.origin != nil }) else { return }
                 let result = await app.refreshAll()
                 if result.added > 0 || result.failed > 0 {
-                    app.fault = "\(result.added) new chapter\(result.added == 1 ? "" : "s")." + (result.failed > 0 ? " \(result.failed) books did not update." : "")
+                    app.fault = Self.report(added: result.added, failed: result.failed)
                 }
             }
             .toolbar {
@@ -62,8 +62,7 @@ struct LibraryScreen: View {
                             Task {
                                 let result = await app.refreshAll()
                                 updating = false
-                                app.fault = result.added == 0 && result.failed == 0 ? "No new chapters."
-                                    : "\(result.added) new chapter\(result.added == 1 ? "" : "s")." + (result.failed > 0 ? " \(result.failed) books did not update." : "")
+                                app.fault = result.added == 0 && result.failed == 0 ? String(localized: "No new chapters.") : Self.report(added: result.added, failed: result.failed)
                             }
                         } label: {
                             if updating { ProgressView() } else { Image(systemName: "arrow.clockwise") }
@@ -80,7 +79,7 @@ struct LibraryScreen: View {
             .overlay(alignment: .bottom) { importBanner }
             .filePicker(isPresented: $importing, types: ComicTypes.all, multiple: true) { urls in
                 if urls.isEmpty {
-                    app.fault = "iOS did not give the file to Asabunko. Import it again."
+                    app.fault = String(localized: "iOS did not give the file to Asabunko. Import it again.")
                 } else {
                     await app.importItems(urls)
                 }
@@ -164,6 +163,12 @@ struct LibraryScreen: View {
         .accessibilityAddTraits(.isHeader)
     }
 
+    /// The result of a check of all books, such as "3 new chapters. 1 books did not update."
+    private static func report(added: Int, failed: Int) -> String {
+        let chapters = added == 1 ? String(localized: "1 new chapter.") : String(localized: "\(added) new chapters.")
+        return failed == 0 ? chapters : chapters + " " + String(localized: "\(failed) books did not update.")
+    }
+
     /// "Asa" is the morning in Japanese, so the app says hello at each time of the day.
     static func greeting(at date: Date) -> String {
         switch Calendar.current.component(.hour, from: date) {
@@ -217,7 +222,7 @@ struct LibraryScreen: View {
                         .font(.system(size: 20))
                 }
                 .accessibilityLabel("Filter the read list")
-                .accessibilityValue(filters.isEmpty ? "Off" : filters.map(\.name).sorted().joined(separator: ", "))
+                .accessibilityValue(filters.isEmpty ? String(localized: "Off") : filters.map(\.name).sorted().joined(separator: ", "))
                 Menu {
                     Picker("Order", selection: $order) {
                         ForEach(ReadListOrder.allCases, id: \.self) { Text($0.name).tag($0) }
@@ -257,7 +262,7 @@ struct LibraryScreen: View {
     private var categoryChips: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
-                chip("All", selected: category == nil) { category = nil }
+                chip(String(localized: "All"), selected: category == nil) { category = nil }
                 ForEach(app.library.categories) { item in
                     chip(item.name, selected: category == item.id) { category = item.id }
                 }
@@ -286,7 +291,7 @@ struct LibraryScreen: View {
             .accessibilityAddTraits(selected ? .isSelected : [])
     }
 
-    private func sectionTitle(_ text: String) -> some View {
+    private func sectionTitle(_ text: LocalizedStringKey) -> some View {
         Text(text)
             .font(Karla.font(19, .bold))
             .accessibilityAddTraits(.isHeader)
@@ -428,16 +433,27 @@ private struct BookTile: View {
     }
 }
 
+extension ReadListOrder {
+    var name: String {
+        switch self {
+        case .added: String(localized: "Date added")
+        case .lastRead: String(localized: "Last read")
+        case .title: String(localized: "Title")
+        case .unread: String(localized: "Unread first")
+        }
+    }
+}
+
 /// A filter of the read list.
 enum LibraryFilter: String, CaseIterable, Hashable {
     case unread, downloaded, comics, novels
 
     var name: String {
         switch self {
-        case .unread: "Unread"
-        case .downloaded: "On the device"
-        case .comics: "Comics"
-        case .novels: "Novels"
+        case .unread: String(localized: "Unread")
+        case .downloaded: String(localized: "On the device")
+        case .comics: String(localized: "Comics")
+        case .novels: String(localized: "Novels")
         }
     }
 

@@ -67,6 +67,22 @@
         }
       }
     },
+    "%lld books did not update.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%lld 冊を更新できませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "有 %lld 本书未能更新。"
+          }
+        }
+      }
+    },
     "%lld chapters": {
       "localizations": {
         "ja": {
@@ -143,6 +159,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld 话新章节"
+          }
+        }
+      }
+    },
+    "%lld new chapters.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "新しい話が %lld 件あります。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "有 %lld 话新章节。"
           }
         }
       }
@@ -239,6 +271,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "1 话新章节"
+          }
+        }
+      }
+    },
+    "1 new chapter.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "新しい話が 1 件あります。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "有 1 话新章节。"
           }
         }
       }
@@ -399,6 +447,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "加入阅读列表"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "すべて"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "全部"
           }
         }
       }
@@ -804,6 +868,22 @@
         }
       }
     },
+    "Comics": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "漫画"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "漫画"
+          }
+        }
+      }
+    },
     "Comparing %lld sources": {
       "localizations": {
         "ja": {
@@ -836,6 +916,22 @@
         }
       }
     },
+    "Continue reading": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "続きを読む"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "继续阅读"
+          }
+        }
+      }
+    },
     "Crop the borders": {
       "localizations": {
         "ja": {
@@ -864,6 +960,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "当前列表（%lld）"
+          }
+        }
+      }
+    },
+    "Date added": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "追加日"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "添加日期"
           }
         }
       }
@@ -1700,6 +1812,22 @@
         }
       }
     },
+    "Last read": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最後に読んだ日"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "最近阅读"
+          }
+        }
+      }
+    },
     "Left and right": {
       "localizations": {
         "ja": {
@@ -2260,6 +2388,22 @@
         }
       }
     },
+    "No new chapters.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "新しい話はありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "没有新章节。"
+          }
+        }
+      }
+    },
     "No results for \"%@\".": {
       "localizations": {
         "ja": {
@@ -2436,6 +2580,22 @@
         }
       }
     },
+    "Novels": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "小説"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "小说"
+          }
+        }
+      }
+    },
     "OK": {
       "localizations": {
         "ja": {
@@ -2496,6 +2656,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "开"
+          }
+        }
+      }
+    },
+    "On the device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "端末にある本"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在设备上"
           }
         }
       }
@@ -2816,6 +2992,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "朗读"
+          }
+        }
+      }
+    },
+    "Read list": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "読書リスト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "阅读列表"
           }
         }
       }
@@ -4324,6 +4516,38 @@
         }
       }
     },
+    "Unread": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "未読"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "未读"
+          }
+        }
+      }
+    },
+    "Unread first": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "未読を先に"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "未读优先"
+          }
+        }
+      }
+    },
     "Updates": {
       "localizations": {
         "ja": {
@@ -4560,6 +4784,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "书架是空的"
+          }
+        }
+      }
+    },
+    "iOS did not give the file to Asabunko. Import it again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "iOS が Asabunko にファイルを渡しませんでした。もう一度読み込んでください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "iOS 没有将文件交给 Asabunko。请重新导入。"
           }
         }
       }
