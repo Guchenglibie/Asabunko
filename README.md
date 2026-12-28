@@ -21,6 +21,8 @@ _Your files and the sources of the community, in one warm app_
   <img src="https://img.shields.io/badge/license-GPL--3.0-17130F?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
+English · [简体中文](README.zh-Hans.md)
+
 </div>
 
 ---
