@@ -22,4 +22,13 @@ final class JapaneseTests: XCTestCase {
         attachment.lifetime = .keepAlways
         add(attachment)
     }
+
+    private let words = LanguageWords(
+        language: "ja", locale: "ja_JP",
+        library: "ライブラリ", discover: "発見", search: "検索", settings: "設定",
+        appearance: "外観", looks: ["端末に合わせる", "暖かいダーク", "紙"],
+        readingMode: "読書モード", modes: ["左から右", "右から左", "縦スクロール"]
+    )
+
+    func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
 }

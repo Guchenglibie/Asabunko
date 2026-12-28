@@ -11,9 +11,9 @@ enum PageFit: String, CaseIterable, Sendable {
 
     var name: String {
         switch self {
-        case .screen: "Fit the screen"
-        case .width: "Fit the width"
-        case .height: "Fit the height"
+        case .screen: String(localized: "Fit the screen")
+        case .width: String(localized: "Fit the width")
+        case .height: String(localized: "Fit the height")
         }
     }
 }
@@ -29,9 +29,9 @@ enum TapZones: String, CaseIterable, Sendable {
 
     var name: String {
         switch self {
-        case .edges: "Left and right"
-        case .forward: "Forward at each edge"
-        case .off: "No turns"
+        case .edges: String(localized: "Left and right")
+        case .forward: String(localized: "Forward at each edge")
+        case .off: String(localized: "No turns")
         }
     }
 }
@@ -194,8 +194,8 @@ final class PageController: UIViewController, UIScrollViewDelegate {
             let imageView = UIImageView()
             imageView.contentMode = .scaleAspectFit
             imageView.isAccessibilityElement = true
-            imageView.accessibilityLabel = "Page \(page.index + 1)"
-            imageView.accessibilityValue = "Loading"
+            imageView.accessibilityLabel = String(localized: "Page \(page.index + 1)")
+            imageView.accessibilityValue = String(localized: "Loading")
             imageView.tag = page.index
             content.addSubview(imageView)
             imageViews.append(imageView)
@@ -215,7 +215,7 @@ final class PageController: UIViewController, UIScrollViewDelegate {
                 var image = await PageImages.shared.image(source, maxPixels: PageImages.screenPixels)
                 if crop, let full = image { image = await Self.cropped(full) }
                 imageView?.image = image
-                imageView?.accessibilityValue = image == nil ? "Not loaded" : "Loaded"
+                imageView?.accessibilityValue = image == nil ? String(localized: "Not loaded") : String(localized: "Loaded")
                 // The real shape of the page sets the start of the scroll again.
                 self?.placed = false
                 self?.view.setNeedsLayout()

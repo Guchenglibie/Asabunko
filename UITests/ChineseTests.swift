@@ -22,4 +22,13 @@ final class ChineseTests: XCTestCase {
         attachment.lifetime = .keepAlways
         add(attachment)
     }
+
+    private let words = LanguageWords(
+        language: "zh-Hans-CN", locale: "zh_CN",
+        library: "书库", discover: "发现", search: "搜索", settings: "设置",
+        appearance: "外观", looks: ["跟随系统", "暖色深色", "纸张"],
+        readingMode: "阅读模式", modes: ["从左到右", "从右到左", "垂直滚动"]
+    )
+
+    func testShowsTheChoicesOfSettings() throws { try checkChoicesOfSettings(words) }
 }

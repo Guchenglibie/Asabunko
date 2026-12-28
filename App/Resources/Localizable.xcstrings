@@ -195,6 +195,22 @@
         }
       }
     },
+    "%lld-%lld of %lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$lld-%2$lld / %3$lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$lld-%2$lld / %3$lld"
+          }
+        }
+      }
+    },
     "1 chapter": {
       "localizations": {
         "ja": {
@@ -884,6 +900,22 @@
         }
       }
     },
+    "Device": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "端末に合わせる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "跟随系统"
+          }
+        }
+      }
+    },
     "Discover": {
       "localizations": {
         "ja": {
@@ -1268,6 +1300,54 @@
         }
       }
     },
+    "Fit the height": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "高さに合わせる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "适合高度"
+          }
+        }
+      }
+    },
+    "Fit the screen": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "画面に合わせる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "适合屏幕"
+          }
+        }
+      }
+    },
+    "Fit the width": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "幅に合わせる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "适合宽度"
+          }
+        }
+      }
+    },
     "Font": {
       "localizations": {
         "ja": {
@@ -1280,6 +1360,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "字体"
+          }
+        }
+      }
+    },
+    "Forward at each edge": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "どちらの端でも次へ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "两侧均向后翻"
           }
         }
       }
@@ -1360,6 +1456,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "隐藏字体许可证"
+          }
+        }
+      }
+    },
+    "Highlight": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ハイライト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "高亮"
           }
         }
       }
@@ -1588,6 +1700,38 @@
         }
       }
     },
+    "Left and right": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "左右でめくる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "左右翻页"
+          }
+        }
+      }
+    },
+    "Left to right": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "左から右"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "从左到右"
+          }
+        }
+      }
+    },
     "Library": {
       "localizations": {
         "ja": {
@@ -1680,6 +1824,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "加载更多"
+          }
+        }
+      }
+    },
+    "Loaded": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "読み込み済み"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "已加载"
           }
         }
       }
@@ -2164,6 +2324,22 @@
         }
       }
     },
+    "No turns": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "めくらない"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "不翻页"
+          }
+        }
+      }
+    },
     "No updates": {
       "localizations": {
         "ja": {
@@ -2192,6 +2368,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "此来源中未找到"
+          }
+        }
+      }
+    },
+    "Not loaded": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "読み込めませんでした"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "加载失败"
           }
         }
       }
@@ -2432,6 +2624,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "页面布局"
+          }
+        }
+      }
+    },
+    "Paper": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "紙"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "纸张"
           }
         }
       }
@@ -2884,6 +3092,38 @@
         }
       }
     },
+    "Right to left": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "右から左"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "从右到左"
+          }
+        }
+      }
+    },
+    "Sans serif": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ゴシック体"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "无衬线体"
+          }
+        }
+      }
+    },
     "Save": {
       "localizations": {
         "ja": {
@@ -3088,6 +3328,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "第 %1$lld 句 / 共 %2$lld 句"
+          }
+        }
+      }
+    },
+    "Serif": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "明朝体"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "衬线体"
           }
         }
       }
@@ -4132,6 +4388,22 @@
         }
       }
     },
+    "Vertical scroll": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "縦スクロール"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "垂直滚动"
+          }
+        }
+      }
+    },
     "Volumes": {
       "localizations": {
         "ja": {
@@ -4160,6 +4432,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "等待下载"
+          }
+        }
+      }
+    },
+    "Warm dark": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "暖かいダーク"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "暖色深色"
           }
         }
       }

@@ -121,7 +121,7 @@ final class ChapterWebView: WKWebView {
 
     override func buildMenu(with builder: UIMenuBuilder) {
         super.buildMenu(with: builder)
-        let highlight = UIAction(title: "Highlight", image: UIImage(systemName: "highlighter")) { [weak self] _ in self?.onHighlight?() }
+        let highlight = UIAction(title: String(localized: "Highlight"), image: UIImage(systemName: "highlighter")) { [weak self] _ in self?.onHighlight?() }
         builder.insertChild(UIMenu(title: "", options: .displayInline, children: [highlight]), atStartOfMenu: .standardEdit)
     }
 }
