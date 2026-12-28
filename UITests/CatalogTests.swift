@@ -15,7 +15,7 @@ final class CatalogTests: XCTestCase {
         app = XCUIApplication()
         app.launchEnvironment["ASABUNKO_ROOT"] = folder.path
         app.launch()
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sources'")).firstMatch.tap()
         app.buttons["Add sources"].tap()
         let box = app.textViews["Source list"]
@@ -65,7 +65,7 @@ final class CatalogTests: XCTestCase {
 
         app.buttons["Download"].tap()
         XCTAssertTrue(app.buttons["In the library"].waitForExistence(timeout: 20))
-        app.tabBars.buttons["Library"].tap()
+        app.tab("Library").tap()
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Server Sunrise 1'")).firstMatch.waitForExistence(timeout: 10))
         shot("5 Library with the download")
     }

@@ -33,7 +33,7 @@ final class SourceSyncTests: XCTestCase {
         app.terminate()
         app.launchArguments = []
         app.launch()
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sources'")).firstMatch.tap()
         app.waitForInstalled(1)
 

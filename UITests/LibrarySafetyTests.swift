@@ -18,7 +18,7 @@ final class LibrarySafetyTests: XCTestCase {
         alert.buttons["OK"].tap()
 
         // A change of the reading mode saves the library in a normal case.
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         XCTAssertTrue(app.buttons["Start a new library"].waitForExistence(timeout: 5))
         let mode = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Reading mode'")).firstMatch
         app.reveal(mode)

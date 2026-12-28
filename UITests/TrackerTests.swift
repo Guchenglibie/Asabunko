@@ -29,7 +29,7 @@ final class TrackerTests: XCTestCase {
         app.buttons["Add to the read list"].tap()
 
         // The sign-in. The Keychain of the simulator can keep a token of an older run.
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         if app.navigationBars["Sources"].exists { app.navigationBars.buttons.element(boundBy: 0).tap() }
         let field = app.textFields["AniList client ID"]
         app.tapAfterScroll(app.buttons["Trackers"], opens: field)
@@ -48,7 +48,7 @@ final class TrackerTests: XCTestCase {
         shot("1 Signed in")
 
         // The link of the book. The sheet searches with the title of the book.
-        app.tabBars.buttons["Library"].tap()
+        app.tab("Library").tap()
         app.button(containing: "Aidoku Sunrise").press(forDuration: 1.2)
         app.buttons["Track"].tap()
         let hit = app.button(containing: "1 chapters")

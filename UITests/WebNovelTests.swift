@@ -41,7 +41,7 @@ final class WebNovelTests: XCTestCase {
         XCTAssertTrue(app.webViews.staticTexts.matching(NSPredicate(format: "label CONTAINS 'Rain came'")).firstMatch.waitForExistence(timeout: 10))
         app.buttons["Close"].tap()
 
-        app.tabBars.buttons["Library"].tap()
+        app.tab("Library").tap()
         XCTAssertTrue(app.staticTexts["Chapter 2 of 2"].waitForExistence(timeout: 5), "The novel is in Continue reading with its place.")
         XCTAssertTrue(app.staticTexts["Read list"].exists, "The bookmarked novel is in the read list.")
         shot("5 Library with a web novel")

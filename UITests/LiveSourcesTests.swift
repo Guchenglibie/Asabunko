@@ -53,7 +53,7 @@ final class LiveSourcesTests: XCTestCase {
         XCTAssertFalse(installing.exists, "All sources install.")
         shot("2 Installed sources")
 
-        app.tabBars.buttons["Discover"].tap()
+        app.tab("Discover").tap()
         XCTAssertTrue(app.buttons["Read"].waitForExistence(timeout: 90), "Discover shows a banner.")
         sleep(6)
         shot("3 Discover")

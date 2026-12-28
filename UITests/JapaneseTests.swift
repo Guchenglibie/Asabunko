@@ -12,9 +12,9 @@ final class JapaneseTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["ライブラリ"].waitForExistence(timeout: 10), "The Library has its Japanese title.")
         XCTAssertTrue(app.staticTexts["本棚は空です"].exists, "The empty shelf is in Japanese.")
         for tab in ["発見", "検索", "設定", "ライブラリ"] {
-            XCTAssertTrue(app.tabBars.buttons[tab].exists, "The tab \(tab) is in Japanese.")
+            XCTAssertTrue(app.tab(tab).exists, "The tab \(tab) is in Japanese.")
         }
-        app.tabBars.buttons["設定"].tap()
+        app.tab("設定").tap()
         let look = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '外観'")).firstMatch
         XCTAssertTrue(look.waitForExistence(timeout: 5), "Settings is in Japanese.")
         let attachment = XCTAttachment(screenshot: app.screenshot())

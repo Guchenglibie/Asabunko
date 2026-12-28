@@ -36,7 +36,7 @@ final class ServerComicTests: XCTestCase {
         sleep(2)
         shot("3 Page of the server")
         app.buttons["Close"].tap()
-        app.tabBars.buttons["Library"].tap()
+        app.tab("Library").tap()
         XCTAssertTrue(app.staticTexts["Chapter 1 of 1"].waitForExistence(timeout: 5))
     }
 

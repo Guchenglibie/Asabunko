@@ -11,18 +11,18 @@ final class AccessibilityChecks: XCTestCase {
         app = XCUIApplication()
         app.launchEnvironment["ASABUNKO_ROOT"] = FileManager.default.temporaryDirectory.appendingPathComponent("asabunko-ui-\(UUID().uuidString)").path
         app.launch()
-        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 10))
+        XCTAssertTrue(app.tab("Library").waitForExistence(timeout: 10))
     }
 
     private func audit(_ tab: String) throws {
-        app.tabBars.buttons[tab].tap()
+        app.tab(tab).tap()
         sleep(1)
         try auditScreen(tab)
     }
 
     /// Audits the screen that shows now.
     private func auditScreen(_ name: String) throws {
-        let bar = app.tabBars.firstMatch.frame
+        let bar = app.tabsFrame(["Library", "Discover", "Search", "Settings"])
         try app.performAccessibilityAudit { issue in
             // The tab bar and the system parts are not the code of the app.
             if let frame = issue.element?.frame, bar.intersects(frame) { return true }
@@ -42,7 +42,7 @@ final class AccessibilityChecks: XCTestCase {
 
     /// The pages of Settings: Sources, Storage, Trackers, and the move of books.
     func testThePagesOfSettings() throws {
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         for row in ["Storage", "Trackers", "Move books to another source"] {
             app.tapAfterScroll(app.buttons[row], opens: app.navigationBars.buttons.element(boundBy: 0))
             sleep(1)

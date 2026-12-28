@@ -44,7 +44,7 @@ final class UpdatesTests: XCTestCase {
 
         // The checks need the notifications. iOS asks for them only one time on a simulator, so a later run
         // of the test gets no question.
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         let checks = app.switches["Check in the background"]
         XCTAssertTrue(checks.waitForExistence(timeout: 5))
         // The settings of the simulator stay after a test, so an older run can leave the checks on.

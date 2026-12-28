@@ -20,7 +20,7 @@ final class PaperbackTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Paperback extensions"].waitForExistence(timeout: 5))
         app.waitForInstalled(1)
 
-        app.tabBars.buttons["Discover"].tap()
+        app.tab("Discover").tap()
         let series = app.button(containing: "Paper Moon")
         XCTAssertTrue(series.waitForExistence(timeout: 15), "Discover shows the popular titles of the extension.")
         XCTAssertTrue(app.staticTexts["Popular comics"].exists)

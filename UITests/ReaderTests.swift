@@ -71,16 +71,16 @@ final class ReaderTests: XCTestCase {
     }
 
     func testChangesTheAppearance() throws {
-        XCTAssertTrue(app.tabBars.buttons["Settings"].waitForExistence(timeout: 10))
-        app.tabBars.buttons["Settings"].tap()
+        XCTAssertTrue(app.tab("Settings").waitForExistence(timeout: 10))
+        app.tab("Settings").tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Appearance'")).firstMatch.tap()
         app.buttons["Warm dark"].tap()
         sleep(1)
         shot("8 Settings, warm dark")
-        app.tabBars.buttons["Library"].tap()
+        app.tab("Library").tap()
         sleep(1)
         shot("9 Empty library, warm dark")
-        app.tabBars.buttons["Settings"].tap()
+        app.tab("Settings").tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Appearance'")).firstMatch.tap()
         app.buttons["Device"].tap()
     }

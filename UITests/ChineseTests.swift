@@ -11,11 +11,10 @@ final class ChineseTests: XCTestCase {
         app.launchArguments += ["-AppleLanguages", "(zh-Hans-CN)", "-AppleLocale", "zh_CN"]
         app.launch()
         XCTAssertTrue(app.staticTexts["书架是空的"].waitForExistence(timeout: 10), "The empty shelf is in Chinese.")
-        // An iPad and a wide phone show the tabs outside a tab bar, so the test looks for the buttons.
         for tab in ["书库", "发现", "搜索", "设置"] {
-            XCTAssertTrue(app.buttons[tab].firstMatch.exists, "The tab \(tab) is in Chinese.")
+            XCTAssertTrue(app.tab(tab).exists, "The tab \(tab) is in Chinese.")
         }
-        app.buttons["设置"].firstMatch.tap()
+        app.tab("设置").tap()
         let look = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '外观'")).firstMatch
         XCTAssertTrue(look.waitForExistence(timeout: 5), "Settings is in Chinese.")
         let attachment = XCTAttachment(screenshot: app.screenshot())

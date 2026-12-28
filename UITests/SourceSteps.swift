@@ -2,9 +2,18 @@ import XCTest
 
 /// The steps that many tests share: the source list in Settings, and the search.
 extension XCUIApplication {
+    /// The button of a tab. An iPad and an iPhone Duo show the tabs outside a tab bar, so the search is for the button.
+    func tab(_ name: String) -> XCUIElement { buttons[name].firstMatch }
+
+    /// The part of the screen that holds the tabs, or a null frame when a reader covers them.
+    func tabsFrame(_ names: [String]) -> CGRect {
+        if tabBars.firstMatch.exists { return tabBars.firstMatch.frame }
+        return names.map { tab($0) }.filter { $0.exists }.reduce(CGRect.null) { $0.union($1.frame) }
+    }
+
     /// Opens Settings, Sources, and saves one line in the source list. The Sources page stays open.
     func saveSourceLine(_ line: String) {
-        tabBars.buttons["Settings"].tap()
+        tab("Settings").tap()
         let sources = buttons.matching(NSPredicate(format: "label BEGINSWITH 'Sources'")).firstMatch
         XCTAssertTrue(sources.waitForExistence(timeout: 5))
         sources.tap()
@@ -25,7 +34,7 @@ extension XCUIApplication {
 
     /// Searches all sources in the Search tab.
     func search(_ text: String) {
-        tabBars.buttons["Search"].tap()
+        tab("Search").tap()
         let field = textFields["Search titles"]
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         field.tap()

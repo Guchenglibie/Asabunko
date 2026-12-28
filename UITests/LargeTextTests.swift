@@ -10,17 +10,17 @@ final class LargeTextTests: XCTestCase {
         app.launchEnvironment["ASABUNKO_ROOT"] = FileManager.default.temporaryDirectory.appendingPathComponent("asabunko-ui-\(UUID().uuidString)").path
         app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
         app.launch()
-        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 10))
+        XCTAssertTrue(app.tab("Library").waitForExistence(timeout: 10))
     }
 
     private func read(_ tab: String) throws {
-        app.tabBars.buttons[tab].tap()
+        app.tab(tab).tap()
         sleep(1)
         let attachment = XCTAttachment(screenshot: app.screenshot())
         attachment.name = "\(tab) at the largest text size"
         attachment.lifetime = .keepAlways
         add(attachment)
-        let bar = app.tabBars.firstMatch.frame
+        let bar = app.tabsFrame(["Library", "Discover", "Search", "Settings"])
         let screen = app.windows.firstMatch.frame
         try app.performAccessibilityAudit(for: [.textClipped, .dynamicType]) { issue in
             // The tab bar and the search field are parts of the system, not the code of the app.
