@@ -11,6 +11,31 @@ the decisions.
 A tag such as `v0.1.0` builds the unsigned IPA and attaches it to a release on
 GitHub as `Asabunko.ipa`.
 
+## 3.1.0 (2026-12-28)
+
+Asabunko in Chinese, and in Japanese on each screen. The UI tests pass on this
+release: 56 of 56, on an iPhone 17 simulator with iOS 27.3. They ran in two
+halves, and one test passed only when it ran again alone. The two tests that
+need real sources from the web did not run.
+
+- The app is in Simplified Chinese on a device in Simplified Chinese. The
+  translation is from Yeyuxiao (Guchenglibie on GitHub).
+- The README is also in Simplified Chinese, from the same person.
+- The text that stayed in English is now in Japanese and in Simplified
+  Chinese: the looks, the reading modes, the page layout, the fonts, the
+  filters and the orders of the Library, Discover, Search, the pages of the
+  sources, the messages of an import and of a backup, the notifications, and
+  the widget. No native speaker has read these new translations yet. If a
+  text is wrong, open an issue.
+- An error that holds the words of a server or of a source stays in English.
+- In Chinese, a novel and an online comic each have their own word for a
+  chapter.
+- The import and "Restore a backup" ask iOS for a copy of the file. Before,
+  "Open" in the file picker could do nothing in an app that a sign tool
+  signed. We do not know if this is the cause for each person in issue 33, so
+  write there if the fault stays.
+- Asabunko is under the GPL, version 3 or later.
+
 ## 3.0.0 (2026-10-24)
 
 Quality. The full UI suite passes on this release: 46 of 46 tests.
