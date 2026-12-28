@@ -18,6 +18,16 @@ extension XCUIApplication {
         if outside.exists { outside.tap() } else { inBar.tap() }
     }
 
+    /// Saves the source list. The keyboard can cover the button, so it goes away first.
+    func saveSourceList(done: String = "Done", save: String = "Save") {
+        if buttons[done].firstMatch.exists { buttons[done].firstMatch.tap() }
+        // A swipe in the text box moves only its text, so the drag starts above the box.
+        for _ in 0..<4 where !buttons[save].isHittable {
+            coordinate(withNormalizedOffset: CGVector(dx: 0.3, dy: 0.25)).press(forDuration: 0.05, thenDragTo: coordinate(withNormalizedOffset: CGVector(dx: 0.3, dy: 0)))
+        }
+        buttons[save].tap()
+    }
+
     /// Opens Settings, Sources, and saves one line in the source list. The Sources page stays open.
     func saveSourceLine(_ line: String) {
         tab("Settings").tap()
@@ -29,7 +39,7 @@ extension XCUIApplication {
         XCTAssertTrue(box.waitForExistence(timeout: 5))
         box.tap()
         box.typeText(line)
-        buttons["Save"].tap()
+        saveSourceList()
         goBack()
     }
 

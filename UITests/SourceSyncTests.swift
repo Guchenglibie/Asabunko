@@ -68,11 +68,13 @@ final class SourceSyncTests: XCTestCase {
         box.tap()
         box.press(forDuration: 1.2)
         let all = app.menuItems["Select All"]
+        // The keyboard can move the box during the press, and then no menu shows.
+        if !all.waitForExistence(timeout: 5) { box.press(forDuration: 1.2) }
         XCTAssertTrue(all.waitForExistence(timeout: 5), "The edit menu shows.")
         all.tap()
         box.typeText(text)
         XCTAssertEqual(box.value as? String, text, "The box has only the new list.")
-        app.buttons["Save"].tap()
+        app.saveSourceList()
         app.goBack()
     }
 
