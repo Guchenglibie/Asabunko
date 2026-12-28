@@ -467,6 +467,22 @@
         }
       }
     },
+    "A quiet morning": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "静かな朝"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "静谧的早晨"
+          }
+        }
+      }
+    },
     "A quiet night for reading": {
       "localizations": {
         "ja": {
@@ -3092,6 +3108,22 @@
         }
       }
     },
+    "Open a book in Asabunko to see it here.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko で本を開くと、ここに表示されます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 Asabunko 中打开一本书，它就会显示在这里。"
+          }
+        }
+      }
+    },
     "Open the page and pass the check once.": {
       "localizations": {
         "ja": {
@@ -4912,6 +4944,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "书籍仍保留在书库中。阅读时其章节会重新下载。"
+          }
+        }
+      }
+    },
+    "The books that you read now.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "今読んでいる本。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "你正在阅读的书。"
           }
         }
       }

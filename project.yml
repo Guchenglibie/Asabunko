@@ -52,6 +52,8 @@ targets:
     sources:
       - Widget
       - Shared
+      # The widget reads its text from the catalog of the app.
+      - App/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.stivengjekaj.asabunko.widget

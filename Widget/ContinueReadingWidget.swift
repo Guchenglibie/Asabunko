@@ -27,7 +27,7 @@ struct ShelfEntry: TimelineEntry {
 /// The app reloads the widget when the shelf changes, so the timeline has one entry and no time to reload.
 struct ShelfProvider: TimelineProvider {
     func placeholder(in context: Context) -> ShelfEntry {
-        ShelfEntry(date: .now, shelf: Shelf(items: [Shelf.Item(id: UUID(), title: "A quiet morning", place: "Page 12 of 40", progress: 0.3)]))
+        ShelfEntry(date: .now, shelf: Shelf(items: [Shelf.Item(id: UUID(), title: String(localized: "A quiet morning"), place: String(localized: "Page \(12) of \(40)"), progress: 0.3)]))
     }
 
     func getSnapshot(in context: Context, completion: @escaping (ShelfEntry) -> Void) {
@@ -83,7 +83,7 @@ private struct BookCell: View {
             .layoutPriority(1)
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(item.title), \(item.place)")
+        .accessibilityLabel(Text(verbatim: "\(item.title), \(item.place)"))
     }
 
     @ViewBuilder
