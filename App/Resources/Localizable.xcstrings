@@ -2916,6 +2916,70 @@
         }
       }
     },
+    "Popular comics": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "人気の漫画"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "热门漫画"
+          }
+        }
+      }
+    },
+    "Popular novels": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "人気の小説"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "热门小说"
+          }
+        }
+      }
+    },
+    "Popular now": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "今人気の作品"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "当前热门"
+          }
+        }
+      }
+    },
+    "Popular on %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ で人気"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ 上的热门作品"
+          }
+        }
+      }
+    },
     "Previous": {
       "localizations": {
         "ja": {
