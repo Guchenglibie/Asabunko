@@ -37,5 +37,7 @@ catalog["strings"] = dict(sorted(strings.items()))
 with open(catalog_path, "w") as f:
     json.dump(catalog, f, ensure_ascii=False, indent=2, sort_keys=True)
     f.write("\n")
-missing = [k for k, e in strings.items() if k in keys and "ja" not in e.get("localizations", {})]
-print(f"{len(keys)} keys, {len(missing)} with no Japanese text.")
+print(f"{len(keys)} keys.")
+for language in sorted({code for entry in strings.values() for code in entry.get("localizations", {})}):
+    missing = [k for k, e in strings.items() if k in keys and language not in e.get("localizations", {})]
+    print(f"{language}: {len(missing)} with no text.")
