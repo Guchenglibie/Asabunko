@@ -73,7 +73,7 @@ final class SourceSyncTests: XCTestCase {
         box.typeText(text)
         XCTAssertEqual(box.value as? String, text, "The box has only the new list.")
         app.buttons["Save"].tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
     }
 
     /// The number of downloads of the Aidoku package from the test server.

@@ -18,7 +18,7 @@ final class BackupTests: XCTestCase {
         let host = URL(string: line)!.host!
         let row = app.button(containing: host)
         XCTAssertTrue(row.waitForExistence(timeout: 5))
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
 
         // The name of the backup has the local time, so the test knows the start of the name.
         let formatter = DateFormatter()
@@ -48,9 +48,9 @@ final class BackupTests: XCTestCase {
         if app.menuItems["Select All"].waitForExistence(timeout: 3) { app.menuItems["Select All"].tap() }
         box.typeText(XCUIKeyboardKey.delete.rawValue)
         app.buttons["Save"].tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         XCTAssertFalse(row.exists, "The line is gone.")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
 
         app.reveal(app.buttons["Restore a backup"])
         app.buttons["Restore a backup"].tap()

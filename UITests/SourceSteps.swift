@@ -11,6 +11,13 @@ extension XCUIApplication {
         return names.map { tab($0) }.filter { $0.exists }.reduce(CGRect.null) { $0.union($1.frame) }
     }
 
+    /// Goes back one screen. A folded iPhone Duo shows the back button outside the navigation bar.
+    func goBack(file: StaticString = #filePath, line: UInt = #line) {
+        let inBar = navigationBars.buttons.firstMatch, outside = buttons["BackButton"].firstMatch
+        XCTAssertTrue(outside.waitForExistence(timeout: 5) || inBar.exists, "The screen has a back button.", file: file, line: line)
+        if outside.exists { outside.tap() } else { inBar.tap() }
+    }
+
     /// Opens Settings, Sources, and saves one line in the source list. The Sources page stays open.
     func saveSourceLine(_ line: String) {
         tab("Settings").tap()
@@ -23,7 +30,7 @@ extension XCUIApplication {
         box.tap()
         box.typeText(line)
         buttons["Save"].tap()
-        navigationBars.buttons.element(boundBy: 0).tap()
+        goBack()
     }
 
     /// Waits until the Sources page shows the number of installed sources.

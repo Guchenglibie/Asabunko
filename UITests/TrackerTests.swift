@@ -30,7 +30,7 @@ final class TrackerTests: XCTestCase {
 
         // The sign-in. The Keychain of the simulator can keep a token of an older run.
         app.tab("Settings").tap()
-        if app.navigationBars["Sources"].exists { app.navigationBars.buttons.element(boundBy: 0).tap() }
+        if app.navigationBars["Sources"].exists { app.goBack() }
         let field = app.textFields["AniList client ID"]
         app.tapAfterScroll(app.buttons["Trackers"], opens: field)
         if app.buttons["Sign out of AniList"].exists { app.buttons["Sign out of AniList"].tap() }

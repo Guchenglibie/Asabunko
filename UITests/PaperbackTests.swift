@@ -58,8 +58,8 @@ final class PaperbackTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["stars"].waitForExistence(timeout: 5), "The root form shows the saved value.")
         shot("5 Paperback settings")
 
-        app.navigationBars.buttons.element(boundBy: 0).tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
+        app.goBack()
         app.button(containing: "Quiet Paper").tap()
         XCTAssertTrue(app.button(containing: "\u{2605} PAPER MOON").waitForExistence(timeout: 15), "The extension reads the new settings.")
     }

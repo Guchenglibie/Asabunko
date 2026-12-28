@@ -52,7 +52,7 @@ final class ServerComicTests: XCTestCase {
         XCTAssertTrue(genres.waitForExistence(timeout: 5), "The filters of the server show.")
         genres.tap()
         app.buttons["Comedy"].tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         app.buttons["Apply"].tap()
         XCTAssertTrue(app.button(containing: "Comedy Strip").waitForExistence(timeout: 10), "The server gets the change of the filter.")
         shot("4 Filtered list of the server")
@@ -61,7 +61,7 @@ final class ServerComicTests: XCTestCase {
         let stars = app.switches["Show stars"]
         XCTAssertTrue(stars.waitForExistence(timeout: 5), "The preferences of the source show.")
         stars.switches.firstMatch.tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         app.buttons["Filters"].tap()
         app.buttons["Reset"].tap()
         app.buttons["Apply"].tap()

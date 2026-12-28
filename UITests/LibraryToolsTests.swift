@@ -125,14 +125,14 @@ final class LibraryToolsTests: XCTestCase {
         // The storage shows the download, and removes it.
         app.tab("Settings").tap()
         // The Settings tab still shows the Sources page from the start of the test.
-        if app.navigationBars["Sources"].exists { app.navigationBars.buttons.element(boundBy: 0).tap() }
+        if app.navigationBars["Sources"].exists { app.goBack() }
         app.tapAfterScroll(app.buttons["Storage"], opens: app.staticTexts["1 chapters on the device"])
         XCTAssertTrue(app.staticTexts["1 chapters on the device"].waitForExistence(timeout: 10), "The storage shows the book with its download.")
         shot("3 Storage")
         app.buttons["Remove all downloads"].tap()
         app.buttons["Remove all"].firstMatch.tap()
         XCTAssertTrue(app.staticTexts["No downloads"].waitForExistence(timeout: 5))
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
 
         // The book moves to the Paperback source, which has the same title.
         app.tapAfterScroll(app.buttons["Move books to another source"], opens: app.button(containing: "Aidoku Sunrise"))
@@ -151,7 +151,7 @@ final class LibraryToolsTests: XCTestCase {
         shot("4 Matches")
         move.tap()
         XCTAssertTrue(app.staticTexts["1 book moved."].waitForExistence(timeout: 10))
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         app.tapAfterScroll(app.buttons["Move books to another source"], opens: app.button(containing: "Aidoku Sunrise"))
         XCTAssertTrue(app.button(containing: "Quiet Paper").waitForExistence(timeout: 5), "The book reads from the new source.")
     }

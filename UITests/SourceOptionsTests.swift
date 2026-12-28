@@ -38,8 +38,8 @@ final class SourceOptionsTests: XCTestCase {
         XCTAssertTrue(stars.waitForExistence(timeout: 5), "The settings of the plugin show.")
         stars.switches.firstMatch.tap()
         shot("3 Source settings")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
+        app.goBack()
         app.button(containing: "Quiet Novels").tap()
         XCTAssertTrue(app.button(containing: "\u{2605} Dawn Tea").waitForExistence(timeout: 10), "The plugin reads the new value of the setting.")
     }

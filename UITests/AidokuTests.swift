@@ -76,7 +76,7 @@ final class AidokuTests: XCTestCase {
         XCTAssertTrue(app.button(containing: "Beta").waitForExistence(timeout: 5), "The choices of the setting show.")
         app.button(containing: "Beta").tap()
         XCTAssertTrue(app.buttons.matching(NSPredicate(format: "label CONTAINS 'Beta' AND label CONTAINS 'Selected'")).firstMatch.waitForExistence(timeout: 5))
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         XCTAssertTrue(app.button(containing: "Beta").waitForExistence(timeout: 5), "The form shows the new choice.")
         let increment = app.buttons["Increment"]
         for value in ["3", "4", "4"] {
@@ -97,7 +97,7 @@ final class AidokuTests: XCTestCase {
         XCTAssertTrue(app.buttons["gore"].waitForExistence(timeout: 5), "The entry goes in the list.")
         app.buttons["gore"].tap()
         XCTAssertFalse(app.buttons["gore"].waitForExistence(timeout: 2), "A tap removes the entry.")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
         XCTAssertTrue(app.buttons["Reset filters"].waitForExistence(timeout: 5))
         app.buttons["Reset filters"].tap()
         XCTAssertTrue(app.staticTexts["Remove all filters?"].waitForExistence(timeout: 5), "The button asks before its action.")

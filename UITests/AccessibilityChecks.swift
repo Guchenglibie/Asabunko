@@ -43,11 +43,11 @@ final class AccessibilityChecks: XCTestCase {
     /// The pages of Settings: Sources, Storage, Trackers, and the move of books.
     func testThePagesOfSettings() throws {
         app.tab("Settings").tap()
-        for row in ["Storage", "Trackers", "Move books to another source"] {
-            app.tapAfterScroll(app.buttons[row], opens: app.navigationBars.buttons.element(boundBy: 0))
+        for (row, title) in [("Storage", "Storage"), ("Trackers", "Trackers"), ("Move books to another source", "Move books")] {
+            app.tapAfterScroll(app.buttons[row], opens: app.navigationBars[title])
             sleep(1)
             try auditScreen(row)
-            app.navigationBars.buttons.element(boundBy: 0).tap()
+            app.goBack()
         }
     }
 

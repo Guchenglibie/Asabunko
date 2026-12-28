@@ -29,7 +29,7 @@ final class CatalogTests: XCTestCase {
         let origin = url.components(separatedBy: "/").prefix(3).joined(separator: "/")
         XCTAssertTrue(app.staticTexts["asa at \(origin)/..."].exists, "The list shows the user name and no password.")
         shot("0 Sources")
-        app.navigationBars.buttons.element(boundBy: 0).tap()
+        app.goBack()
     }
 
     func testBrowsesStreamsAndDownloadsAComic() throws {
