@@ -78,9 +78,12 @@ struct LibraryScreen: View {
                 }
             }
             .overlay(alignment: .bottom) { importBanner }
-            .fileImporter(isPresented: $importing, allowedContentTypes: ComicTypes.all, allowsMultipleSelection: true) { result in
-                guard case let .success(urls) = result else { return }
-                Task { await app.importItems(urls) }
+            .filePicker(isPresented: $importing, types: ComicTypes.all, multiple: true) { urls in
+                if urls.isEmpty {
+                    app.fault = "iOS did not give the file to Asabunko. Import it again."
+                } else {
+                    await app.importItems(urls)
+                }
             }
             // A notification of new chapters opens its book.
             .onChange(of: app.openRequest, initial: true) { _, id in
