@@ -82,7 +82,7 @@ Asabunko has no sources in it. Your books stay on your device.
 - Back up and restore the library in one file
 - A Home Screen widget of the books that you read now
 - Share the file of a book: a CBZ, a PDF, or an EPUB
-- English and Japanese
+- English, Japanese, and Simplified Chinese
 - Keep the screen on, sort the read list, mark chapters as read, and move
   one book or many books to another source
 - See the storage of the downloads, and remove the chapters that you read

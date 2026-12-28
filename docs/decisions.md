@@ -711,7 +711,9 @@ The choices:
   writes the text of each Swift file, because SWIFT_EMIT_LOC_STRINGS is on.
   scripts/strings.py puts each new key into the catalog after a build, and
   marks the keys that the code does not use now. Japanese is the first
-  language. A text that the code makes from parts, such as an error, stays
+  language, and Simplified Chinese (zh-Hans) is the second. XcodeGen reads the
+  languages from the catalog, so a new language needs no change in
+  project.yml. A text that the code makes from parts, such as an error, stays
   in English.
 - The widget and the app share the App Group
   group.io.github.stivengjekaj.asabunko. The app writes the first four books
