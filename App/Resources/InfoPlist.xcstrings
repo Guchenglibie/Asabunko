@@ -1,0 +1,28 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asabunko opens the catalogs of the servers on your network, such as Komga or Kavita."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko は、Komga や Kavita など、ネットワーク上のサーバのカタログを開きます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asabunko 会打开你网络中服务器上的目录，例如 Komga 或 Kavita。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
