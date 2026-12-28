@@ -124,10 +124,11 @@ struct SettingsScreen: View {
                 // The time is in the name, so a new backup does not take the place of an older one.
                 defaultFilename: "Asabunko " + Self.stamp.string(from: .now)
             ) { _ in exporting = nil }
-            .fileImporter(isPresented: $restoring, allowedContentTypes: [.json]) { result in
-                guard case let .success(url) = result else { return }
-                let access = url.startAccessingSecurityScopedResource()
-                defer { if access { url.stopAccessingSecurityScopedResource() } }
+            .filePicker(isPresented: $restoring, types: [.json]) { urls in
+                guard let url = urls.first else {
+                    message = "iOS did not give the file to Asabunko. Choose it again."
+                    return
+                }
                 do {
                     pending = try Backup.decode(Data(contentsOf: url))
                 } catch Backup.Failure.newer {
