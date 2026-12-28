@@ -781,3 +781,21 @@ The choices:
   app about it. A copy needs no permission, so the fault does not occur.
 - The picker makes a copy of each file or folder that a person picks. The app
   removes the copies after the import.
+
+## 2026-12-28: The text that was still in English
+
+- This adds to the text decision of "The platform". A full sentence of the app
+  is in the catalog, also when it holds a name or a number. A text that joins
+  the words of an error or of a source to other words stays in English, such
+  as "The library was not saved:" with its reason. The errors of AsaCore also
+  stay in English, because the package has no catalog.
+- The widget uses the catalog of the app, so each text has one translation.
+- A chapter of a novel and a chapter of an online comic are the same word in
+  English, but not in Chinese. So "series.place" and "series.chapter" are the
+  keys of the comic, and the English text is in the code.
+- The names of the orders and of the source kinds are in the app, not in
+  AsaCore, for the same reason as the errors.
+- Each new translation has the state needs_review in the catalog, until a
+  native speaker reads it. scripts/strings.py counts these texts.
+- Reason: the user read the choices of Settings and the Library in English on
+  a device in Chinese.
